@@ -67,6 +67,15 @@ void main() {
             final client = KeyenceSr751Client(
               defaultHost: simulator.address.address,
               defaultPort: simulator.port,
+              verifyIdentityOnConnect: true,
+              allowedCommands: const <String>{
+                'KEYENCE',
+                'ERRSTAT',
+                'LON',
+                'LOFF',
+                'T1',
+                'BEEP',
+              },
               reconnectBaseDelay: const Duration(milliseconds: 40),
               reconnectMaxDelay: const Duration(milliseconds: 150),
             );
@@ -292,6 +301,8 @@ void main() {
               final client = KeyenceSr751Client(
                 defaultHost: simulator.address.address,
                 defaultPort: simulator.port,
+                verifyIdentityOnConnect: true,
+                allowedCommands: const <String>{'KEYENCE'},
               );
               ref.onDispose(client.dispose);
               return client;

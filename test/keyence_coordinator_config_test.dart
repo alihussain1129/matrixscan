@@ -44,6 +44,8 @@ void main() {
           final client = KeyenceSr751Client(
             defaultHost: sim.address.address,
             defaultPort: sim.port,
+            verifyIdentityOnConnect: true,
+            allowedCommands: const <String>{'KEYENCE'},
           );
           ref.onDispose(client.dispose);
           return client;
