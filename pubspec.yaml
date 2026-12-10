@@ -23,7 +23,7 @@ dependencies:
   google_mlkit_text_recognition: ^0.17.1
   image_picker: ^1.2.4
   path_provider: ^2.1.6
-  permission_handler: ^13.0.2
+  permission_handler: ^13.1.1
   pointycastle: ^4.0.0
   qr_flutter: ^4.1.0
   share_plus: ^13.3.1
